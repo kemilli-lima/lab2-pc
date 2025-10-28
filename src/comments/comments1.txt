@@ -1,0 +1,1 @@
+Q1 - Processa uma turma por vez e as provas dos alunos são processadas de forma sequencial (1..n). O tempo é diretamente proporcional a quantidade de alunos e de turma

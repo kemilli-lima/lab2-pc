@@ -1,0 +1,1 @@
+Q2 - Nas soluções que implementamos, tanto em Python, quanto em C, não compartilhamos espaços na memória entre as threads. Isso porque, cada thread acessa apenas o índice de sua turma correspondente. 
